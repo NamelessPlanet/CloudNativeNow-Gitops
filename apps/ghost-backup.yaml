@@ -55,7 +55,7 @@ spec:
                     name: ghost-backup-creds
                     key: name
               - name: DAYS_TO_KEEP
-                value: "7"
+                value: "30"
             command:
             - /bin/sh
             - -c
